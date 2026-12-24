@@ -1,0 +1,6 @@
+"case_id","referral","requested_principal_usd","case_status","recommended_action"
+"FI-001","Suspected identity theft","18500","confirmed_fraud","Confirmed fraud in scenario; recommend stopping processing and escalating to fraud operations."
+"FI-002","Income and employment discrepancies","24000","pending_verification","Further verification; request updated records through approved channels and defer underwriting recommendation."
+"FI-003","Fraudulent financial documentation","32000","confirmed_fraud","Confirmed fraud in scenario; recommend stopping processing and escalating for documented review."
+"FI-004","Suspicious duplicate applications","12000","explained","Close fraud referral as explained; merge duplicate records under approved procedure and return for routine underwriting."
+"FI-005","Bank account ownership discrepancy","27500","pending_verification","Further verification; defer disbursement recommendation until ownership is independently confirmed."
