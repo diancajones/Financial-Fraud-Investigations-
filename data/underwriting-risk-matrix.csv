@@ -1,0 +1,6 @@
+"case_id","risk","requested_principal_usd","review_severity","evidence_status","verification","recommended_action","proposed_control_owner","proposed_control"
+"FI-001","Identity theft","18500","High","Confirmed in scenario","Independent identity corroboration","Escalate; recommend stop processing","Fraud operations","Independent identity check and evidence review"
+"FI-002","Income inconsistency","24000","Moderate","Unresolved","Current payroll and employer confirmation","Defer recommendation pending verification","Underwriting","Reconcile income periods and confirm employment"
+"FI-003","Document alteration","32000","High","Confirmed in scenario","Independent source document confirmation","Escalate; recommend stop processing","Fraud operations","Source verification and evidence provenance"
+"FI-004","Duplicate submission","12000","Low","Explained","Linked case records and applicant confirmation","Return to routine underwriting","Loan operations","Duplicate warning and linked audit trail"
+"FI-005","Account ownership mismatch","27500","High","Unresolved","Independent ownership confirmation","Defer disbursement recommendation","Loan operations","Verify ownership before release"
