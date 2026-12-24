@@ -2,6 +2,10 @@
 
 **Independent professional portfolio simulation | Dianca Jones**
 
+## Explore the project
+
+**[Live interactive dashboard](https://diancajones.github.io/Financial-Fraud-Investigations-/)** · [Executive findings](docs/executive-findings.md) · [Investigation casebook](docs/investigation-casebook.md) · [Risk assessment](docs/underwriting-risk-assessment.md) · [MySQL analysis](sql/investigation_analysis.sql)
+
 ## Professional experience
 Inspired by my experience as a Sr. Fraud & Underwriting Specialist at LendingPoint (June 2016–August 2018), including suspicious financial transaction investigations, anomaly analysis, risk evaluation, documentation and fraud prevention compliance.
 
@@ -21,6 +25,6 @@ Review synthetic loan applications, identify inconsistencies requiring investiga
 This is an educational simulation, not a production underwriting or credit decision system. Fraud indicators require human verification; credit risk alone is not evidence of fraud. No protected characteristics, actual consumer records or proprietary employer data are used. Recommendations are illustrative, not actual lending decisions.
 
 ## Status
-Project scope approved. Dataset, analysis, investigation cases and dashboard are under development.
+Dashboard deployed (user confirmed access). Dataset generator, SQL, five illustrative cases, risk assessment and executive findings are published. Narrated demonstration pending. Dataset generation and live MySQL execution remain unverified.
 
 [Professional portfolio](https://github.com/diancajones)
